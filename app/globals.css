@@ -1,0 +1,146 @@
+@import "tailwindcss";
+
+.prose {
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+.prose p {
+  margin-top: 0;
+  margin-bottom: 1.25rem;
+}
+
+.prose h1 {
+  font-size: 2.25rem;
+  font-weight: 700;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+}
+
+.prose h2 {
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin-top: 1.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.prose ul,
+.prose ol {
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+  padding-left: 1.5rem;
+}
+
+.legal-editor {
+  width: 100%;
+}
+
+.legal-editor .ProseMirror {
+  outline: none;
+}
+
+div[data-legal-page] {
+  width: 8.5in;
+  min-height: 11in;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.18);
+  margin: 0 auto 48px auto;
+}
+
+.legal-page-content {
+  height: 11in;
+  padding: 1in;
+  box-sizing: border-box;
+  overflow: hidden;
+  color: #111827;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 16px;
+  line-height: 1.75;
+}
+
+.legal-page-content {
+  min-height: 11in;
+}
+
+.legal-page-content p {
+  margin-top: 0;
+  margin-bottom: 1.25rem;
+}
+
+.legal-page-content h1 {
+  font-size: 2.25rem;
+  font-weight: 700;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+}
+
+.legal-page-content h2 {
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin-top: 1.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.legal-page-content ul,
+.legal-page-content ol {
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+  padding-left: 1.5rem;
+}
+
+.legal-page-content li {
+  margin-top: 0.25rem;
+  margin-bottom: 0.25rem;
+}
+
+.legal-page-content ul {
+  list-style-type: disc;
+  list-style-position: outside;
+}
+
+.legal-page-content ol {
+  list-style-type: decimal;
+  list-style-position: outside;
+}
+
+.legal-page-content strong {
+  font-weight: 700;
+}
+
+.legal-page-content em {
+  font-style: italic;
+}
+
+.legal-placeholder {
+  color: #9ca3af;
+  pointer-events: none;
+}
+
+@media print {
+  @page {
+    size: Letter;
+    margin: 0;
+  }
+
+  body {
+    background: #ffffff;
+    margin: 0;
+  }
+
+  div[data-legal-page] {
+    box-shadow: none;
+    border: none;
+    margin: 0;
+    page-break-before: always;
+    break-before: page;
+  }
+
+  div[data-legal-page]:first-child {
+    page-break-before: auto;
+    break-before: auto;
+  }
+
+  .legal-placeholder {
+    display: none;
+  }
+}
